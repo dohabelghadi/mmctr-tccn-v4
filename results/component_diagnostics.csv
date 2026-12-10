@@ -1,0 +1,11 @@
+component,roc_auc,log_loss,evaluation_mode
+full,0.903562,0.301186,inference_only_no_retraining
+content_only,0.611865,0.490182,inference_only_no_retraining
+local_clock_only,0.695056,0.466684,inference_only_no_retraining
+factorized_only,0.823226,0.390583,inference_only_no_retraining
+conditional_only,0.490271,0.500289,inference_only_no_retraining
+behavior_only,0.79903,0.416566,inference_only_no_retraining
+without_local,0.896729,0.310852,inference_only_no_retraining
+without_shared,0.825935,0.407966,inference_only_no_retraining
+without_content,0.900763,0.30392,inference_only_no_retraining
+without_behavior,0.858555,0.351318,inference_only_no_retraining

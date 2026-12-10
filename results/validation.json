@@ -1,0 +1,12 @@
+{
+  "metric": "validation_roc_auc",
+  "auc": 0.9035618867590443,
+  "logloss": 0.3011856447027461,
+  "best_epoch": 7,
+  "training_rows": 6155540,
+  "validation_rows": 340220,
+  "unlabeled_test_rows": 343025,
+  "source": "notebooks/MMCTR_Competition.ipynb outputs",
+  "hidden_test_score": null,
+  "compliance_certified": false
+}

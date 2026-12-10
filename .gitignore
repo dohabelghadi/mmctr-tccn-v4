@@ -1,0 +1,9 @@
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+/kaggle/working/
+*.parquet
+*.csv.gz
+submission.csv
+submission.zip
+checkpoints/
